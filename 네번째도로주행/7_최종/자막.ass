@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR Bold,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,50,50,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.10,0:00:02.60,Default,,0,0,0,,사탕까지 챙기셨네.
+Dialogue: 0,0:00:02.60,0:00:04.20,Default,,0,0,0,,소풍 오셨어요?
+Dialogue: 0,0:00:10.26,0:00:11.40,Default,,0,0,0,,출발해도 될까요?
+Dialogue: 0,0:00:12.02,0:00:13.20,Default,,0,0,0,,네 번째시죠?
+Dialogue: 0,0:00:13.20,0:00:15.10,Default,,0,0,0,,이 나이에 면허는, 사고 위험이에요.
+Dialogue: 0,0:00:21.48,0:00:22.80,Default,,0,0,0,,택시 타시면 되잖아요.
+Dialogue: 0,0:00:22.80,0:00:24.10,Default,,0,0,0,,고생을 사서 하세요.
+Dialogue: 0,0:00:24.42,0:00:26.50,Default,,0,0,0,,택시비가 한 달에 오십만 원이에요.
+Dialogue: 0,0:00:27.40,0:00:30.50,Default,,0,0,0,,오십만 원 아끼시다가,\N오천만 원짜리 사고 내십니다.
+Dialogue: 0,0:00:34.08,0:00:36.16,Default,,0,0,0,,세 시까지는 꼭 가야 해서요.
+Dialogue: 0,0:00:36.24,0:00:37.40,Default,,0,0,0,,약속 있으세요?
+Dialogue: 0,0:00:37.40,0:00:39.20,Default,,0,0,0,,시험 중엔 시계 보지 마세요.
+Dialogue: 0,0:00:45.80,0:00:46.90,Default,,0,0,0,,지금 뭐 하세요?
+Dialogue: 0,0:00:46.90,0:00:48.50,Default,,0,0,0,,시험 중에 서면 실격이에요!
+Dialogue: 0,0:00:49.90,0:00:51.10,Default,,0,0,0,,실격 주세요.
+Dialogue: 0,0:00:56.94,0:00:58.60,Default,,0,0,0,,어르신, 제 말 들리세요?
+Dialogue: 0,0:00:58.60,0:01:00.30,Default,,0,0,0,,단 거 드셔야 해요.
+Dialogue: 0,0:01:03.18,0:01:05.30,Default,,0,0,0,,여기 버스 정류장 앞이에요.
+Dialogue: 0,0:01:05.60,0:01:07.30,Default,,0,0,0,,일흔 넘은 남자분, 저혈당 같아요.
+Dialogue: 0,0:01:07.30,0:01:08.70,Default,,0,0,0,,의식은 있어요.
+Dialogue: 0,0:01:15.10,0:01:16.20,Default,,0,0,0,,고맙소.
+Dialogue: 0,0:01:17.68,0:01:19.60,Default,,0,0,0,,저혈당인 건, 어떻게 아셨어요?
+Dialogue: 0,0:01:19.96,0:01:21.60,Default,,0,0,0,,손 떨리고, 식은땀 나고.
+Dialogue: 0,0:01:21.60,0:01:23.50,Default,,0,0,0,,우리 남편이 꼭 그래요.
+Dialogue: 0,0:01:24.11,0:01:25.40,Default,,0,0,0,,남편분이 어디 편찮으세요?
+Dialogue: 0,0:01:25.45,0:01:26.40,Default,,0,0,0,,투석해요.
+Dialogue: 0,0:01:26.44,0:01:28.70,Default,,0,0,0,,일주일에 세 번, 네 시간씩.
+Dialogue: 0,0:01:28.86,0:01:30.30,Default,,0,0,0,,끝나고 나오면 손이 떨려요.
+Dialogue: 0,0:01:30.82,0:01:33.30,Default,,0,0,0,,그때 이 사탕 하나가,\N사람을 살려요.
+Dialogue: 0,0:01:34.68,0:01:36.30,Default,,0,0,0,,오늘 세 시가 투석이에요.
+Dialogue: 0,0:01:36.56,0:01:38.80,Default,,0,0,0,,면허 따려는 것도, 그거 하나예요.
+Dialogue: 0,0:01:41.48,0:01:43.10,Default,,0,0,0,,감독관님. 실격 주셔도 돼요.
+Dialogue: 0,0:01:43.10,0:01:45.40,Default,,0,0,0,,그래도 하나만 물을게요.
+Dialogue: 0,0:01:45.76,0:01:48.80,Default,,0,0,0,,면허는, 멈출 줄 아는 사람한테\N주는 거 아닌가요?
+Dialogue: 0,0:01:50.86,0:01:54.40,Default,,0,0,0,,비상등 켜고, 길가에 붙이고,\N사이드까지 채우셨어요.
+Dialogue: 0,0:01:54.76,0:01:55.90,Default,,0,0,0,,감점할 데가 없네요.
+Dialogue: 0,0:01:56.40,0:01:57.60,Default,,0,0,0,,타세요, 어머님.
+Dialogue: 0,0:01:57.60,0:01:59.95,Default,,0,0,0,,시험 아직 안 끝났습니다.
+Dialogue: 0,0:02:02.30,0:02:04.60,Default,,0,0,0,,여보, 내가 데리러 갈게요.
