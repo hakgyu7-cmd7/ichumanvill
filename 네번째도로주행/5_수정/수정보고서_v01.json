@@ -1,0 +1,252 @@
+{
+ "kind": "fix",
+ "eyebrow": "네 번째 도로주행 · 수정 보고서 1차",
+ "title": "480p 초안 v01 수정 계획",
+ "subtitle": "인물 자리가 바뀌어 보이는 것, 차가 인도 위에 있는 것, 위치·소품 디테일 부족을 고칩니다. 원인은 클립마다 카메라 방향을 모델에게 맡긴 것이라, 자리 배치를 그림으로 먼저 고정하고 클립을 다시 만듭니다.",
+ "video": "../4_초안/네번째도로주행_480p초안_v01.mp4",
+ "feedback": [
+  "각각 장면에서 인물이 운전석과 조수석을 왔다갔다해. 한국은 좌측이 운전대야.",
+  "그리고 중간에 인도위에서 차가 움직여.",
+  "장면 하나하나 디테일을 더 살렸으면 좋겠어. 장면구도에서 사람의 인물 대사 뿐 아니라 위치같은것도 고정으로 들어가야 할 것 같고 여러 디테일이 부족해."
+ ],
+ "stats": [
+  {
+   "value": "12개",
+   "label": "다시 만들 클립 (3번만 유지)"
+  },
+  {
+   "value": "2장",
+   "label": "자리 배치 고정 그림"
+  },
+  {
+   "value": "약 91",
+   "label": "크레딧 (480p)"
+  },
+  {
+   "value": "2:08 → 2:08",
+   "label": "길이"
+  }
+ ],
+ "timeline": {
+  "duration": 128.4,
+  "clips": [
+   {
+    "n": 1,
+    "start": 0,
+    "end": 10.03
+   },
+   {
+    "n": 2,
+    "start": 10.03,
+    "end": 19.06
+   },
+   {
+    "n": 3,
+    "start": 19.06,
+    "end": 31.09
+   },
+   {
+    "n": 4,
+    "start": 31.09,
+    "end": 39.12
+   },
+   {
+    "n": 5,
+    "start": 39.12,
+    "end": 50.15
+   },
+   {
+    "n": 6,
+    "start": 50.15,
+    "end": 56.19
+   },
+   {
+    "n": 7,
+    "start": 56.19,
+    "end": 70.21
+   },
+   {
+    "n": 8,
+    "start": 70.21,
+    "end": 79.24
+   },
+   {
+    "n": 9,
+    "start": 79.24,
+    "end": 90.27
+   },
+   {
+    "n": 10,
+    "start": 90.27,
+    "end": 100.3
+   },
+   {
+    "n": 11,
+    "start": 100.3,
+    "end": 110.33
+   },
+   {
+    "n": 12,
+    "start": 110.33,
+    "end": 121.36
+   },
+   {
+    "n": 13,
+    "start": 121.36,
+    "end": 128.4
+   }
+  ],
+  "marks": [
+   {
+    "label": "①",
+    "start": 0,
+    "end": 19.06,
+    "kind": "fix"
+   },
+   {
+    "label": "①",
+    "start": 31.09,
+    "end": 56.19,
+    "kind": "fix"
+   },
+   {
+    "label": "②",
+    "start": 41,
+    "end": 45,
+    "kind": "fix"
+   },
+   {
+    "label": "③",
+    "start": 56.19,
+    "end": 110.33,
+    "kind": "fix"
+   },
+   {
+    "label": "②",
+    "start": 116,
+    "end": 121.36,
+    "kind": "fix"
+   },
+   {
+    "label": "①",
+    "start": 121.36,
+    "end": 128.4,
+    "kind": "fix"
+   }
+  ]
+ },
+ "items_title": "항목별 계획",
+ "items": [
+  {
+   "id": "①",
+   "title": "차 안: 운전석·조수석이 바뀌어 보임",
+   "range": "0:00~0:56, 2:01~2:08",
+   "clip": "1·2·4·5·6·13번",
+   "technique": "D 방향 (자리 고정 그림 + 화면 방향 고정)",
+   "credits": 40,
+   "status": "계획",
+   "problem": "카메라가 차 밖 조수석 창, 운전석 쪽, 뒷좌석을 오가며 찍어서 옥순이 화면 왼쪽·오른쪽을 오간다. 0:55에는 옥순이 내린 뒤 감독관이 운전대 앞에 앉아 있다. 실제로 자리를 바꾼 것처럼 보인다. (3번 클립은 뒷좌석에서 찍어 옥순 왼쪽, 감독관 오른쪽으로 맞다.)",
+   "cause": "프롬프트에 '운전석 왼쪽/조수석 오른쪽'만 쓰고 카메라 위치와 화면 속 좌우를 정하지 않았다. 모델이 클립마다 반대편에서 찍었다.",
+   "method": "① 자리 배치 그림 1장(뒷좌석 가운데에서 본 차 안: 왼쪽 운전대 앞 옥순, 오른쪽 감독관, 가운데 컵홀더 사탕 봉지)을 GPT Image 2.6으로 만들어 모든 차 안 클립의 레퍼런스로 넣는다. ② 화면 방향 고정: 옥순은 언제나 화면 왼쪽, 감독관은 언제나 화면 오른쪽. ③ 쓸 수 있는 카메라는 4개뿐: 뒷좌석 가운데 넓게 / 감독관 왼쪽 어깨 너머로 옥순 / 옥순 오른쪽 어깨 너머로 감독관 / 손·컵홀더·계기판 가까이. 차 밖에서 창문 너머로 찍기, 앞유리 밖에서 찍기 금지.",
+   "before": [
+    3.5,
+    13.5,
+    37.0,
+    48.5,
+    55.0,
+    127.0
+   ],
+   "prompt": "Left-hand-drive Korean car: the steering wheel is on the LEFT. OKSOON always sits in the LEFT front seat behind the wheel; THE EXAMINER always sits in the RIGHT front passenger seat. They never swap seats. Screen geography is locked: Oksoon always on the LEFT of the frame, the examiner always on the RIGHT. Allowed shots only: wide from the back-seat center; over the examiner's left shoulder onto Oksoon; over Oksoon's right shoulder onto the examiner; close inserts of hands, cup holder, dashboard. Never shoot from outside the car or through the windshield from the front."
+  },
+  {
+   "id": "②",
+   "title": "차가 인도 위에 있음",
+   "range": "0:41~0:45, 1:56~2:01",
+   "clip": "5·12번",
+   "technique": "A 문장 + D 방향",
+   "credits": 17,
+   "status": "계획",
+   "problem": "0:42 앞유리 너머로 정류장 인도가 정면에 보여 차가 인도로 달려 들어가는 것처럼 보인다. 1:58 노란 차가 인도 쪽 보도블록 위에 서 있다.",
+   "cause": "'정류장 옆 길가에 세운다'만 쓰고 차가 차도(아스팔트) 위에만 있다는 말이 없었다. 정류장 그림을 앞유리 너머 정면으로 썼다.",
+   "method": "5번: 정류장은 오른쪽 옆 창으로 지나가며 보이고, 차는 끝까지 아스팔트 차선 위. 오른쪽 가장자리(연석 옆 차도)에 붙여 선다. 12번: 차는 연석 옆 아스팔트 차도에 서 있고, 감독관은 인도에서 연석을 내려가 차의 왼쪽(운전석 문, 차도 쪽)을 연다. 버스 정류장 넓은 그림도 '차는 차도 위' 배치 그림을 새로 1장 만든다.",
+   "before": [
+    42.5,
+    118.5
+   ],
+   "prompt": "The car stays on the asphalt road lane at all times and never drives onto or parks on the sidewalk. It stops in the road right beside the curb; the sidewalk, bench and bus stop are beyond the curb."
+  },
+  {
+   "id": "③",
+   "title": "정류장 장면: 인물 위치가 컷마다 바뀜, 디테일 부족",
+   "range": "0:56~1:50",
+   "clip": "7·8·9·10·11번",
+   "technique": "D 방향 + C 연기·디테일",
+   "credits": 40,
+   "status": "계획",
+   "problem": "할아버지-옥순-감독관의 좌우가 컷마다 바뀐다. 1:39에는 옥순 왼쪽·할아버지 오른쪽, 1:52에는 할아버지 왼쪽·옥순 오른쪽. 사탕 껍질, 휴대폰, 채점판 같은 소품의 위치도 정해지지 않았다.",
+   "cause": "클립마다 '정류장에서'만 쓰고 세 사람의 서 있는 자리와 카메라 방향을 정하지 않았다.",
+   "method": "정류장 배치 그림 1장(인도 쪽에서 차도를 바라봄: 왼쪽 벤치에 할아버지, 가운데 무릎 꿇은 옥순, 오른쪽에 선 감독관, 오른쪽 뒤 차도 연석 옆에 비상등 켠 노란 차)을 만들어 레퍼런스로 넣는다. 좌우 순서 '할아버지 왼쪽 → 옥순 가운데 → 감독관 오른쪽'을 모든 컷에서 고정한다. 소품: 사탕은 옥순 카디건 오른쪽 주머니, 휴대폰은 옥순 왼손, 사탕 껍질은 옥순 오른손, 채점판은 감독관 왼팔에 낀다. 시각·동작·숨 고르기를 초 단위로 더 자세히 쓴다.",
+   "before": [
+    60.0,
+    85.0,
+    99.0,
+    105.0
+   ],
+   "prompt": "Screen order is locked in every shot: the old man on the LEFT (seated on the left end of the bench), Oksoon in the CENTER (kneeling, later standing), the examiner on the RIGHT (standing). The yellow car waits on the asphalt road at the curb in the right background with hazard lights blinking."
+  },
+  {
+   "id": "④",
+   "title": "그 밖의 디테일 보강",
+   "range": "전체",
+   "clip": "1·2·4·5·6·12·13번",
+   "technique": "C 연기·디테일",
+   "credits": 0,
+   "status": "계획",
+   "problem": "사탕 봉지가 떨어진 자리, 비상등 버튼, 사이드 브레이크 위치, 손목시계 손, 문 여는 쪽 같은 디테일이 클립마다 달라진다.",
+   "cause": "소품 자리를 프롬프트마다 정하지 않았다.",
+   "method": "모든 차 안 프롬프트에 고정: 사탕 봉지는 두 앞좌석 사이 컵홀더, 비상등 버튼은 대시보드 가운데 빨간 세모 버튼, 사이드 브레이크는 두 좌석 사이 손잡이, 시계는 옥순 왼손목, 채점판은 감독관 무릎 위, 옥순은 운전석 문(왼쪽, 차도 쪽)으로 내린다. 12번 클립의 대본에 없는 '아유…' 소리도 없앤다. 크레딧은 ①②③의 다시 만들기에 포함.",
+   "before": [
+    1.0,
+    46.0,
+    115.5
+   ]
+  }
+ ],
+ "costs": {
+  "rows": [
+   [
+    "자리 배치 그림 2장 (차 안 1, 정류장 1)",
+    4
+   ],
+   [
+    "차 안 클립 1·2·4·5·6·13 다시 (51초)",
+    38.25
+   ],
+   [
+    "정류장 클립 7~12 다시 (65초)",
+    48.75
+   ]
+  ],
+  "total": "약 91",
+  "note": "480p 초안 기준 · Wan 3.0 1초 0.75 · 지금까지 110 사용"
+ },
+ "decisions": [
+  {
+   "q": "정류장 클립 7~11번",
+   "pick": "위치 고정을 위해 함께 다시 만들기 (추천, 위 값에 포함)",
+   "alt": "7~11은 그대로 두고 차 관련 1·2·4·5·6·12·13만 다시 (약 59)"
+  },
+  {
+   "q": "다시 만든 클립이 또 자리가 바뀌면",
+   "pick": "그 클립만 자리 배치 그림을 첫 장면으로 넣어 한 번 더 (클립당 약 5~10)",
+   "alt": "그 컷만 잘라 내기"
+  }
+ ],
+ "next": [
+  "자리 배치 그림 2장 먼저 만들어 확인 (약 4)",
+  "클립 12개 한 번에 다시 만들기 (약 87)",
+  "1초 간격 정지 화면으로 좌우·차 위치 확인, 받아쓰기로 대사 확인",
+  "3번 클립과 함께 이어 붙여 480p 초안 v02"
+ ],
+ "footer": "네 번째 도로주행 · 수정 보고서 v01"
+}
