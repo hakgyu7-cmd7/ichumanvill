@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,NanumSquare,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1.2,2,30,30,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:04.91,Default,,0,0,0,,대답해라. 너, 정말 카엘이냐?
+Dialogue: 0,0:00:05.01,0:00:09.55,Default,,0,0,0,,카엘 하르트. 오늘부터\N조금 달라졌을 뿐이다.
+Dialogue: 0,0:00:11.33,0:00:14.03,Default,,0,0,0,,30일이다. 잊지 마라.
+Dialogue: 0,0:00:18.13,0:00:22.03,Default,,0,0,0,,오늘 밤 기숙사에서 보자, 마력 0.
+Dialogue: 0,0:00:27.13,0:00:30.90,Default,,0,0,0,,또 레온이야. 네가 대련에서\N이겨서 화난 거야.
+Dialogue: 0,0:00:31.17,0:00:33.88,Default,,0,0,0,,또라니. 이런 일이 자주 있었나.
+Dialogue: 0,0:00:34.39,0:00:37.69,Default,,0,0,0,,1년 내내. 넌 한 번도 화를 안 냈어.
+Dialogue: 0,0:00:37.79,0:00:40.59,Default,,0,0,0,,그냥 웃으면서 주워 담았지.
+Dialogue: 0,0:00:41.49,0:00:45.59,Default,,0,0,0,,바보 같은 놈. 이\N몸으로 1년이나 참았군.
+Dialogue: 0,0:00:46.39,0:00:48.99,Default,,0,0,0,,카엘… 너 오늘 좀 이상해.
+Dialogue: 0,0:00:49.41,0:00:51.91,Default,,0,0,0,,짐 싸는 거 도와주러 왔다.
+Dialogue: 0,0:00:52.01,0:00:54.91,Default,,0,0,0,,어차피 30일 뒤면 나갈 거잖아.
+Dialogue: 0,0:00:55.11,0:00:57.51,Default,,0,0,0,,네 지팡이부터 고치는 게 어떠냐.
+Dialogue: 0,0:00:57.71,0:01:00.61,Default,,0,0,0,,이 자식이! 가둬!
+Dialogue: 0,0:01:05.23,0:01:09.03,Default,,0,0,0,,레온! 결계 안은 숨이\N막혀! 당장 풀어!
+Dialogue: 0,0:01:10.13,0:01:12.63,Default,,0,0,0,,마력 0이 결계를 어떻게 깨겠어.
+Dialogue: 0,0:01:12.83,0:01:14.73,Default,,0,0,0,,밤새 거기 있어라.
+Dialogue: 0,0:01:16.30,0:01:20.84,Default,,0,0,0,,세 놈이 엮은 결계라. 이음매가 셋이군.
+Dialogue: 0,0:01:28.49,0:01:31.39,Default,,0,0,0,,결계를… 목검으로?
+Dialogue: 0,0:01:31.59,0:01:34.19,Default,,0,0,0,,짐은 네가 다시 들여놔라.
+Dialogue: 0,0:01:41.46,0:01:44.46,Default,,0,0,0,,세, 세드릭 형님!
+Dialogue: 0,0:01:44.56,0:01:48.70,Default,,0,0,0,,레온. 마력 0한테 두 번이나 졌군.
+Dialogue: 0,0:01:51.86,0:01:55.85,Default,,0,0,0,,세드릭 아르덴. 학원\N수석이야. 대련제 우승 후보.
+Dialogue: 0,0:01:58.95,0:02:03.22,Default,,0,0,0,,재밌네. 그런데 마법학원에\N검은 필요 없지.
+Dialogue: 0,0:02:03.99,0:02:07.14,Default,,0,0,0,,대련제 명단에서 저 이름은 지워.

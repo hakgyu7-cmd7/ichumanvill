@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,NanumSquare,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1.2,2,30,30,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.73,0:00:09.90,Default,,0,0,0,,지울 수 있으면 지워 봐라.
+Dialogue: 0,0:00:10.53,0:00:14.83,Default,,0,0,0,,좋아. 대련제 전에 퇴교\N심사부터 받게 해 주지.
+Dialogue: 0,0:00:14.93,0:00:16.43,Default,,0,0,0,,내일 아침이다.
+Dialogue: 0,0:00:18.13,0:00:21.83,Default,,0,0,0,,퇴교 심사는 떨어지면\N그 자리에서 쫓겨나!
+Dialogue: 0,0:00:22.23,0:00:24.83,Default,,0,0,0,,그럼 떨어지지 않으면 되겠군.
+Dialogue: 0,0:00:27.27,0:00:30.66,Default,,0,0,0,,카엘 하르트. 퇴교 심사를 시작한다.
+Dialogue: 0,0:00:30.79,0:00:34.18,Default,,0,0,0,,조건은 하나. 저 돌 골렘을 쓰러뜨려라.
+Dialogue: 0,0:00:38.33,0:00:42.12,Default,,0,0,0,,골렘은 내가 움직인다.\N이번엔 장난 아니야.
+Dialogue: 0,0:00:42.22,0:00:45.52,Default,,0,0,0,,교관님! 레온이 조종하는 건 반칙이에요!
+Dialogue: 0,0:00:45.74,0:00:49.17,Default,,0,0,0,,실전에선 적이 봐주지 않지. 시작해.
+Dialogue: 0,0:00:57.60,0:01:00.49,Default,,0,0,0,,불 속에서 골렘한테 맞아 봐라!
+Dialogue: 0,0:01:08.42,0:01:10.32,Default,,0,0,0,,불길에도 결이 있다.
+Dialogue: 0,0:01:23.04,0:01:25.15,Default,,0,0,0,,돌덩이는 돌덩이답게.
+Dialogue: 0,0:01:36.18,0:01:39.78,Default,,0,0,0,,내 지팡이… 또…!
+Dialogue: 0,0:01:40.58,0:01:43.18,Default,,0,0,0,,퇴교 심사, 통과.
+Dialogue: 0,0:01:47.91,0:01:51.01,Default,,0,0,0,,카엘! 통과야!
+Dialogue: 0,0:01:51.71,0:01:56.01,Default,,0,0,0,,골렘을 반으로라. 마력도 없이.
+Dialogue: 0,0:01:57.34,0:02:01.27,Default,,0,0,0,,대련제 본선에서 내가 직접 상대해 주지.
+Dialogue: 0,0:02:01.32,0:02:04.67,Default,,0,0,0,,줍는 순간, 결투 승낙이다.

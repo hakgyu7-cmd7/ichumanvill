@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,NanumSquare,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.6,1.2,2,30,30,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.32,0:00:09.80,Default,,0,0,0,,천마 무진천! 여기서 끝이다.
+Dialogue: 0,0:00:12.86,0:00:16.92,Default,,0,0,0,,넷이서 하나를 쫓아왔나. 정파답군.
+Dialogue: 0,0:00:17.56,0:00:20.01,Default,,0,0,0,,마교는 오늘로 사라진다.
+Dialogue: 0,0:00:23.28,0:00:26.46,Default,,0,0,0,,본좌의 목을 원하면, 직접 와라.
+Dialogue: 0,0:00:33.00,0:00:36.60,Default,,0,0,0,,이것이 정파의 검인가. 가볍구나.
+Dialogue: 0,0:00:37.68,0:00:40.92,Default,,0,0,0,,검으로는 못 이기지. 그렇다면.
+Dialogue: 0,0:00:45.97,0:00:49.07,Default,,0,0,0,,이… 비겁한 놈들…!
+Dialogue: 0,0:00:49.31,0:00:51.60,Default,,0,0,0,,다시는 올라오지 마라.
+Dialogue: 0,0:01:01.73,0:01:05.08,Default,,0,0,0,,일어나, 카엘. 아직 안 끝났어.
+Dialogue: 0,0:01:07.41,0:01:09.12,Default,,0,0,0,,헉… 헉… 여긴… 어디냐.
+Dialogue: 0,0:01:09.42,0:01:14.49,Default,,0,0,0,,머리라도 맞았냐? 마력 0짜리 주제에.
+Dialogue: 0,0:01:14.59,0:01:17.33,Default,,0,0,0,,레온, 그만해! 카엘은\N마법을 못 쓰잖아!
+Dialogue: 0,0:01:17.61,0:01:20.81,Default,,0,0,0,,그러니까 오늘 퇴교시키자는 거지.
+Dialogue: 0,0:01:22.50,0:01:25.97,Default,,0,0,0,,이 손… 본좌의 손이 아니군.
+Dialogue: 0,0:01:26.08,0:01:29.16,Default,,0,0,0,,카엘… 마력 0… 퇴교라.
+Dialogue: 0,0:01:35.23,0:01:39.63,Default,,0,0,0,,카엘! 지난달에도 레온한테 당하고\N한 번도 맞선 적 없잖아. 그냥 항복해!
+Dialogue: 0,0:01:39.73,0:01:43.23,Default,,0,0,0,,한 번도… 맞선 적이 없다고.
+Dialogue: 0,0:01:43.83,0:01:47.13,Default,,0,0,0,,이 몸의 주인은 참 많이도 참았군.
+Dialogue: 0,0:01:47.65,0:01:51.13,Default,,0,0,0,,이번엔 진짜다. 피해 봐, 카엘.
+Dialogue: 0,0:01:52.33,0:01:55.66,Default,,0,0,0,,목검? 마법학원에서 목검이라고?
+Dialogue: 0,0:02:08.40,0:02:09.55,Default,,0,0,0,,…말도 안 돼.
+Dialogue: 0,0:02:09.60,0:02:11.26,Default,,0,0,0,,뭐 해! 다 같이 쳐!
+Dialogue: 0,0:02:30.15,0:02:32.25,Default,,0,0,0,,불장난은 끝났나.
+Dialogue: 0,0:02:32.57,0:02:33.95,Default,,0,0,0,,거기까지!
+Dialogue: 0,0:02:37.67,0:02:41.26,Default,,0,0,0,,카엘 하르트. 마법 대련에서 검을 썼군.
+Dialogue: 0,0:02:41.31,0:02:42.96,Default,,0,0,0,,마법으로 덤빈 건 저쪽이다.
+Dialogue: 0,0:02:43.01,0:02:46.86,Default,,0,0,0,,규칙은 규칙이다. 30일\N뒤 왕국 대련제가 열린다.
+Dialogue: 0,0:02:47.11,0:02:49.34,Default,,0,0,0,,거기서 우승 못 하면, 퇴교다.
+Dialogue: 0,0:02:49.39,0:02:53.12,Default,,0,0,0,,하하, 끝났네, 카엘.
+Dialogue: 0,0:02:56.71,0:02:58.57,Default,,0,0,0,,카엘, 어떡해. 30일밖에 없어.
+Dialogue: 0,0:02:58.67,0:03:03.24,Default,,0,0,0,,30일이면 충분하다. 마법? 필요 없다.
+Dialogue: 0,0:03:03.91,0:03:06.76,Default,,0,0,0,,본좌는 검 하나로 충분하다.
+Dialogue: 0,0:03:08.13,0:03:10.87,Default,,0,0,0,,너… 정말 카엘이냐?
