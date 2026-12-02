@@ -1,0 +1,93 @@
+{
+ "output": "부의금장부_480p초안_v02.mp4",
+ "duration": 123.39,
+ "size": "480x854",
+ "fps": 30.0,
+ "parts": [
+  {
+   "part": 1,
+   "src": "clips/c01.mp4",
+   "start": 0.0,
+   "end": 8.034,
+   "length": 8.034
+  },
+  {
+   "part": 2,
+   "src": "clips/c02.mp4",
+   "start": 8.034,
+   "end": 18.065,
+   "length": 10.031
+  },
+  {
+   "part": 3,
+   "src": "clips/c03.mp4",
+   "start": 18.065,
+   "end": 30.093,
+   "length": 12.028
+  },
+  {
+   "part": 4,
+   "src": "clips/c04.mp4",
+   "start": 30.093,
+   "end": 40.124,
+   "length": 10.031
+  },
+  {
+   "part": 5,
+   "src": "clips/c05.mp4",
+   "start": 40.124,
+   "end": 52.152,
+   "length": 12.028
+  },
+  {
+   "part": 6,
+   "src": "clips/c06a.mp4",
+   "start": 52.152,
+   "end": 59.187,
+   "length": 7.035
+  },
+  {
+   "part": 7,
+   "src": "clips/c06b.mp4",
+   "start": 59.187,
+   "end": 67.221,
+   "length": 8.034
+  },
+  {
+   "part": 8,
+   "src": "clips/c07.mp4",
+   "start": 67.221,
+   "end": 81.246,
+   "length": 14.025
+  },
+  {
+   "part": 9,
+   "src": "clips/c08.mp4",
+   "start": 81.246,
+   "end": 93.274,
+   "length": 12.028
+  },
+  {
+   "part": 10,
+   "src": "clips/c09.mp4",
+   "start": 93.274,
+   "end": 105.302,
+   "length": 12.028
+  },
+  {
+   "part": 11,
+   "src": "clips/c10.mp4",
+   "start": 105.302,
+   "end": 115.333,
+   "length": 10.031
+  },
+  {
+   "part": 12,
+   "src": "clips/c11.mp4",
+   "start": 115.333,
+   "end": 123.367,
+   "length": 8.034
+  }
+ ],
+ "note": "4단계 클립 경계 = 그 부분의 start + 그 부분 plan.json의 클립 시각"
+}
