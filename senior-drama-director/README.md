@@ -109,7 +109,10 @@ claude.ai 웹에서는 claude.ai/plugins 화면 오른쪽 위에 같은 「추�
 1. 터미널에서 Codex 설치: `npm install -g @openai/codex`
 2. 로그인: `codex login` (ChatGPT Plus/Pro 계정) — 또는 `OPENAI_API_KEY` 환경 변수
 3. (선택) 공식 플러그인: 클로드 코드에서 `/plugin marketplace add openai/codex-plugin-cc` → `/plugin install codex@openai-codex` → `/codex:setup`으로 상태 점검
-4. 확인: `python3 ~/.claude/skills/senior-drama-director/scripts/codex_review.py check` → `CODEX_READY`
+4. 확인 → `CODEX_READY`
+   - 맥: `python3 ~/.claude/skills/senior-drama-director/scripts/codex_review.py check`
+   - 윈도우(명령 프롬프트): `python "%USERPROFILE%\.claude\skills\senior-drama-director\scripts\codex_review.py" check`
+   - 파일이 없다고 나오면 플러그인으로 올린 스킬이라 다른 폴더에 있는 것: `dir /s /b "%USERPROFILE%\.claude\codex_review.py"`로 찾은 경로를 쓴다
 
 연결이 안 돼 있으면 스킬이 「클로드 대체 검토로 할지 / 검토 없이 갈지」를 물어봅니다.
 

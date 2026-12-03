@@ -61,7 +61,8 @@ def logged_in(codex):
     if os.environ.get("OPENAI_API_KEY") or os.environ.get("CODEX_API_KEY"):
         return True
     try:
-        r = subprocess.run([codex, "login", "status"], capture_output=True, text=True, timeout=30)
+        r = subprocess.run([codex, "login", "status"], capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=30)
     except Exception:
         return False
     out = (r.stdout + r.stderr).lower()
@@ -73,7 +74,8 @@ def cmd_check(_args):
     if not codex:
         print("CODEX_MISSING: codex 명령이 없습니다. 설치: npm install -g @openai/codex")
         return 2
-    ver = subprocess.run([codex, "--version"], capture_output=True, text=True).stdout.strip()
+    ver = subprocess.run([codex, "--version"], capture_output=True, text=True,
+                         encoding="utf-8", errors="replace").stdout.strip()
     if not logged_in(codex):
         print(f"CODEX_NOT_LOGGED_IN: {ver} 설치됨, 로그인 필요. 실행: codex login "
               "(ChatGPT 계정) 또는 OPENAI_API_KEY 설정")
@@ -118,7 +120,7 @@ def cmd_review(args):
         cmd.append("-")
         try:
             r = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                               timeout=args.timeout)
+                               encoding="utf-8", errors="replace", timeout=args.timeout)
         except subprocess.TimeoutExpired:
             print(f"CODEX_FAILED: {args.timeout}초 안에 끝나지 않았습니다.")
             return 4
@@ -140,6 +142,11 @@ def cmd_review(args):
 
 
 def main():
+    for st in (sys.stdout, sys.stderr):
+        try:
+            st.reconfigure(encoding="utf-8")
+        except Exception:
+            pass
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check", help="codex 설치·로그인 확인")
