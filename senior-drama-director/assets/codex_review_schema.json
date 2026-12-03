@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["score_total", "scores", "verdict", "summary", "strengths", "issues", "prev_issue_check"],
+  "properties": {
+    "score_total": {"type": "integer", "minimum": 0, "maximum": 10},
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hook", "seed", "twist", "ending", "safety"],
+      "properties": {
+        "hook": {"type": "integer", "minimum": 0, "maximum": 2},
+        "seed": {"type": "integer", "minimum": 0, "maximum": 2},
+        "twist": {"type": "integer", "minimum": 0, "maximum": 2},
+        "ending": {"type": "integer", "minimum": 0, "maximum": 2},
+        "safety": {"type": "integer", "minimum": 0, "maximum": 2}
+      }
+    },
+    "verdict": {"type": "string", "enum": ["통과", "수정 권장", "수정 필요"]},
+    "summary": {"type": "string"},
+    "strengths": {"type": "array", "items": {"type": "string"}},
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "severity", "category", "location", "quote", "problem", "suggestion", "rewrite"],
+        "properties": {
+          "id": {"type": "string"},
+          "severity": {"type": "string", "enum": ["치명", "중요", "사소"]},
+          "category": {"type": "string", "enum": ["훅", "숫자·씨앗", "반전", "응징·어록", "엔딩", "인물·말투", "감정선", "안전·화면", "IP", "분량·호흡", "기타"]},
+          "location": {"type": "string"},
+          "quote": {"type": "string"},
+          "problem": {"type": "string"},
+          "suggestion": {"type": "string"},
+          "rewrite": {"type": "string"}
+        }
+      }
+    },
+    "prev_issue_check": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status", "note"],
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"type": "string", "enum": ["해결", "일부 해결", "미해결", "근거 타당"]},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  }
+}
