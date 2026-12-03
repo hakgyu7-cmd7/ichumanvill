@@ -1,0 +1,72 @@
+{
+ "output": "월세3년_480p초안_v01.mp4",
+ "duration": 134.25,
+ "size": "480x854",
+ "fps": 30.0,
+ "parts": [
+  {
+   "part": 1,
+   "src": "clips/01.mp4",
+   "start": 0.0,
+   "end": 12.028,
+   "length": 12.028
+  },
+  {
+   "part": 2,
+   "src": "clips/02.mp4",
+   "start": 12.028,
+   "end": 25.054,
+   "length": 13.026
+  },
+  {
+   "part": 3,
+   "src": "clips/03.mp4",
+   "start": 25.054,
+   "end": 40.077,
+   "length": 15.023
+  },
+  {
+   "part": 4,
+   "src": "clips/04.mp4",
+   "start": 40.077,
+   "end": 55.1,
+   "length": 15.023
+  },
+  {
+   "part": 5,
+   "src": "clips/05.mp4",
+   "start": 55.1,
+   "end": 70.123,
+   "length": 15.023
+  },
+  {
+   "part": 6,
+   "src": "clips/06.mp4",
+   "start": 70.123,
+   "end": 90.162,
+   "length": 20.039
+  },
+  {
+   "part": 7,
+   "src": "clips/07.mp4",
+   "start": 90.162,
+   "end": 108.18,
+   "length": 18.018
+  },
+  {
+   "part": 8,
+   "src": "clips/08.mp4",
+   "start": 108.18,
+   "end": 121.206,
+   "length": 13.026
+  },
+  {
+   "part": 9,
+   "src": "clips/09.mp4",
+   "start": 121.206,
+   "end": 134.232,
+   "length": 13.026
+  }
+ ],
+ "note": "4단계 클립 경계 = 그 부분의 start + 그 부분 plan.json의 클립 시각"
+}
