@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,NanumGothic,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,50,50,430,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.50,Default,,0,0,0,,엄마, 이번 달 우리 집 월세\N70만 원, 아직 안 들어왔던데?
+Dialogue: 0,0:00:05.50,0:00:10.50,Default,,0,0,0,,준호야. 아버지 퇴직하신 날인데,\N그 얘기부터니?
+Dialogue: 0,0:00:14.83,0:00:16.03,Default,,0,0,0,,웬 차 키냐?
+Dialogue: 0,0:00:16.43,0:00:19.23,Default,,0,0,0,,아, 회사 차예요… 회사 차.
+Dialogue: 0,0:00:25.05,0:00:30.35,Default,,0,0,0,,3년 동안 매달 70만 원.\N다 합치니까 2천5백이 넘더라.
+Dialogue: 0,0:00:30.35,0:00:31.65,Default,,0,0,0,,갑자기 왜 그러세요.
+Dialogue: 0,0:00:31.65,0:00:35.75,Default,,0,0,0,,나 이제 월급 없다.\N다음 달부터 월세는 너희가 내라.
+Dialogue: 0,0:00:35.75,0:00:40.05,Default,,0,0,0,,아버지, 갑자기 70만 원이 빠지면…\N저희도 계획이 있는데요.
+Dialogue: 0,0:00:40.08,0:00:43.08,Default,,0,0,0,,여보… 한두 달만 더 내줄까요?
+Dialogue: 0,0:00:43.08,0:00:44.98,Default,,0,0,0,,언제까지 부모가 내 줘.
+Dialogue: 0,0:00:44.98,0:00:46.68,Default,,0,0,0,,자기 생활은 자기들이 해야지.
+Dialogue: 0,0:00:46.68,0:00:48.98,Default,,0,0,0,,엄마가 자리 잡을 때까지라고\N하셨잖아요.
+Dialogue: 0,0:00:48.98,0:00:50.58,Default,,0,0,0,,그래, 그랬지.
+Dialogue: 0,0:00:50.58,0:00:53.48,Default,,0,0,0,,엄마는 그 말 지키느라\N새 옷 한 벌 안 샀어.
+Dialogue: 0,0:00:55.10,0:01:01.10,Default,,0,0,0,,어머님, 더 내 주지 마세요.\N진작 끊으셨어야 했어요.
+Dialogue: 0,0:01:01.10,0:01:03.10,Default,,0,0,0,,1년 전에 그만 받자고 했어요.
+Dialogue: 0,0:01:03.10,0:01:08.10,Default,,0,0,0,,준호 씨가… 부모님이 괜찮다시는데\N왜 거절하냐고요.
+Dialogue: 0,0:01:08.10,0:01:10.10,Default,,0,0,0,,처음 듣는 얘기구나.
+Dialogue: 0,0:01:10.12,0:01:13.62,Default,,0,0,0,,준호 씨가 맡은 통장,\N어제 처음 열어 봤어요.
+Dialogue: 0,0:01:13.62,0:01:16.92,Default,,0,0,0,,2천5백은 있어야 하는데…\N4백만 원뿐이에요.
+Dialogue: 0,0:01:16.92,0:01:20.12,Default,,0,0,0,,준호야.\N주머니에 있는 거, 꺼내 볼래?
+Dialogue: 0,0:01:22.82,0:01:25.12,Default,,0,0,0,,회사 차 아니에요.\N2년 반 전에 뽑았어요.
+Dialogue: 0,0:01:25.12,0:01:28.12,Default,,0,0,0,,할부가… 한 달에 68만 원이에요.
+Dialogue: 0,0:01:29.12,0:01:30.12,Default,,0,0,0,,회사 차라면서요…
+Dialogue: 0,0:01:30.16,0:01:36.66,Default,,0,0,0,,준호야. 엄마가 보낸 70만 원이,\N네 집 월세였니, 네 차 할부였니?
+Dialogue: 0,0:01:36.66,0:01:38.16,Default,,0,0,0,,…죄송해요.
+Dialogue: 0,0:01:38.16,0:01:41.66,Default,,0,0,0,,부모 돈은 건너가라고\N놓아 주는 징검다리야.
+Dialogue: 0,0:01:41.66,0:01:44.16,Default,,0,0,0,,그 위에 주저앉아 살라고\N놓는 게 아니다.
+Dialogue: 0,0:01:44.16,0:01:48.16,Default,,0,0,0,,1년 전 네 아내 말이,\N이 집에서 제일 어른스러웠다.
+Dialogue: 0,0:01:48.18,0:01:50.18,Default,,0,0,0,,고맙다, 수진아.
+Dialogue: 0,0:01:50.18,0:01:54.68,Default,,0,0,0,,네가 아니었으면, 나는 또\N한두 달만 하고 보냈을 거다.
+Dialogue: 0,0:01:54.68,0:01:57.18,Default,,0,0,0,,이제 통장도, 이 키도 네가 쥐어라.
+Dialogue: 0,0:01:57.18,0:02:00.18,Default,,0,0,0,,할부 다 갚을 때까지.
+Dialogue: 0,0:02:00.18,0:02:01.18,Default,,0,0,0,,네, 어머님.
+Dialogue: 0,0:02:01.21,0:02:02.91,Default,,0,0,0,,다음 달부터 제가 낼게요.
+Dialogue: 0,0:02:02.91,0:02:05.41,Default,,0,0,0,,다음 달 말고. 이번 달부터.
+Dialogue: 0,0:02:07.31,0:02:10.21,Default,,0,0,0,,여보, 그건 월세가 아니었어요.
+Dialogue: 0,0:02:10.21,0:02:13.01,Default,,0,0,0,,아들 철드는 걸\N3년 미룬 값이었네요.
