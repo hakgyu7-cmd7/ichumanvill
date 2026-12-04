@@ -1,0 +1,121 @@
+{
+ "output": "내후배_친자_480p초안_v01.mp4",
+ "duration": 202.45,
+ "size": "480x854",
+ "fps": 30.0,
+ "parts": [
+  {
+   "part": 1,
+   "src": "clips/clip01.mp4",
+   "start": 0.0,
+   "end": 12.028,
+   "length": 12.028
+  },
+  {
+   "part": 2,
+   "src": "clips/clip02.mp4",
+   "start": 12.028,
+   "end": 24.056,
+   "length": 12.028
+  },
+  {
+   "part": 3,
+   "src": "clips/clip03.mp4",
+   "start": 24.056,
+   "end": 36.084,
+   "length": 12.028
+  },
+  {
+   "part": 4,
+   "src": "clips/clip04.mp4",
+   "start": 36.084,
+   "end": 48.112,
+   "length": 12.028
+  },
+  {
+   "part": 5,
+   "src": "clips/clip05.mp4",
+   "start": 48.112,
+   "end": 60.14,
+   "length": 12.028
+  },
+  {
+   "part": 6,
+   "src": "clips/clip06.mp4",
+   "start": 60.14,
+   "end": 71.169,
+   "length": 11.029
+  },
+  {
+   "part": 7,
+   "src": "clips/clip07.mp4",
+   "start": 71.169,
+   "end": 82.198,
+   "length": 11.029
+  },
+  {
+   "part": 8,
+   "src": "clips/clip08.mp4",
+   "start": 82.198,
+   "end": 96.223,
+   "length": 14.025
+  },
+  {
+   "part": 9,
+   "src": "clips/clip09.mp4",
+   "start": 96.223,
+   "end": 108.251,
+   "length": 12.028
+  },
+  {
+   "part": 10,
+   "src": "clips/clip10.mp4",
+   "start": 108.251,
+   "end": 120.279,
+   "length": 12.028
+  },
+  {
+   "part": 11,
+   "src": "clips/clip11.mp4",
+   "start": 120.279,
+   "end": 133.305,
+   "length": 13.026
+  },
+  {
+   "part": 12,
+   "src": "clips/clip12.mp4",
+   "start": 133.305,
+   "end": 146.331,
+   "length": 13.026
+  },
+  {
+   "part": 13,
+   "src": "clips/clip13.mp4",
+   "start": 146.331,
+   "end": 160.356,
+   "length": 14.025
+  },
+  {
+   "part": 14,
+   "src": "clips/clip14.mp4",
+   "start": 160.356,
+   "end": 175.379,
+   "length": 15.023
+  },
+  {
+   "part": 15,
+   "src": "clips/clip15.mp4",
+   "start": 175.379,
+   "end": 188.405,
+   "length": 13.026
+  },
+  {
+   "part": 16,
+   "src": "clips/clip16.mp4",
+   "start": 188.405,
+   "end": 202.43,
+   "length": 14.025
+  }
+ ],
+ "note": "4단계 클립 경계 = 그 부분의 start + 그 부분 plan.json의 클립 시각"
+}
